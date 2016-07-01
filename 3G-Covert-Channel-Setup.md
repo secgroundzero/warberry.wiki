@@ -12,4 +12,5 @@ For the 3G connectivity control side i use www.weaved.com although other options
 On the WarBerryPi run the following commands to install the weaved service:
 
 ``` sudo apt-get install weavedconnectd ```
+
 ``` sudo weavedinstaller ```
