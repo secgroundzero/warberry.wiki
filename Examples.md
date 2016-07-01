@@ -10,7 +10,7 @@
 
 ### Change the port scan intensity
 
-``` sudo python warberry.py -I wlan0 -I -T2```
+``` sudo python warberry.py -I wlan0 -i -T2```
 
 ### Change the port scan type
 
@@ -18,18 +18,18 @@
 
 ``` sudo python warberry.py --attack --tcpudp ```
 
-### Change the port scan intensity
+### Specify hostname to use while scanning
 
-``` sudo python warberry.py -I wlan0 -I -T2```
+``` sudo python warberry.py -N HackerPC```
 
-### Change the port scan intensity
+### Disable poison mode 
 
-``` sudo python warberry.py -I wlan0 -I -T2```
+``` sudo python warberry.py -I wlan0 -i -T3 -N HackerPC --poison```
 
-### Change the port scan intensity
+### Change the number of network packets to capture
 
-``` sudo python warberry.py -I wlan0 -I -T2```
+``` sudo python warberry.py --packets 40```
 
-### Change the port scan intensity
+### Disable service enumeration modules
 
-``` sudo python warberry.py -I wlan0 -I -T2```
+``` sudo python warberry.py -I wlan0 --enumeration```
