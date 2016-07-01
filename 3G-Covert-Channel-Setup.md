@@ -1,7 +1,7 @@
 My personal favorite 3G USB Sticks are:
 
-1) Huawei E303
-2) Huawei E173
+* Huawei E303
+* Huawei E173
 
 I found E303 to be the best option for earlier Rasbian releases nd E173 to be working fine out of the box for Rasbian Jessie.
 
@@ -14,3 +14,18 @@ On the WarBerryPi run the following commands to install the weaved service:
 ``` sudo apt-get install weavedconnectd ```
 
 ``` sudo weavedinstaller ```
+
+Follow the default installation instructions
+
+![alt tag](http://i67.tinypic.com/30bp6k0.png)
+
+Now every time the WarBerryPi is alive the weaved main page will show it as Online.
+
+![alt tag](http://tinypic.com?ref=28jxg6w)
+
+To see the connection options click the name of the WarBerryPi.
+
+![alt tag](http://i64.tinypic.com/rrrwqq.png)
+
+
+
