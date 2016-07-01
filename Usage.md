@@ -1,4 +1,4 @@
-
+```
   --version                             show program's version number and exit
   -h, --help                            show this help message and exit
   -a ATTACKTYPE, --attack=ATTACKTYPE    Attack Mode. Default: --attack
@@ -24,3 +24,4 @@ example usage: sudo python warberry.py -a -T                Attack all TCP Ports
                sudo python warberry.py -I eth0 -i -T3       Use the eth0 interface and T3 scanning intensity
                sudo python warberry.py -I eth0 -N HackerPC  Use the eth0 interface and change hostname to HackerPC
 
+```
