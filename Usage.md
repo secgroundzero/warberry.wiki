@@ -15,13 +15,4 @@
   -S, --sniffer                         Enable Sniffer only mode. Default: Off
   -C, --clear                           Clear previous output folders in ../Results
   -m, --man                             Print WarBerry man pages
-
-
-example usage: sudo python warberry.py -a -T                Attack all TCP Ports
-               sudo python warberry.py --attack --topudp    Scan only the top udp ports
-               sudo python warberry.py -r                   Use only the recon modules
-               sudo python warberry.py -H -I wlan0          Use the wlan0 interface and dont change hostname
-               sudo python warberry.py -I eth0 -i -T3       Use the eth0 interface and T3 scanning intensity
-               sudo python warberry.py -I eth0 -N HackerPC  Use the eth0 interface and change hostname to HackerPC
-
 ```
