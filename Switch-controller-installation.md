@@ -5,6 +5,7 @@ I drilled a small hole on the top of the casing to fit the switch as shown below
 ![alt tag](https://github.com/secgroundzero/warberry/blob/master/SCREENS/WPi-switch.JPG)
 
 Create the switch controller script. Change the pins and script location according to your setup.
+On the RPi3 i have the switch connected to PIN6 and PIN16 which correspond to GND and BCM23.
 
 ```
 
