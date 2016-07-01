@@ -1,6 +1,6 @@
 ## Usage Examples
 
-### Default run
+#### Default run
 
 ``` sudo python warberry.py ```
 
@@ -10,7 +10,7 @@
 
 ### Change the port scan intensity
 
-``` sudo python warberry.py -I wlan0 -i -T2```
+``` sudo python warberry.py -I wlan0 --intensity -T2```
 
 ### Change the port scan type
 
