@@ -17,7 +17,7 @@ On the WarBerryPi run the following commands to install the weaved service:
 
 Follow the default installation instructions
 
-![alt tag](http://i67.tinypic.com/30bp6k0.png)
+![alt tag](http://tinypic.com/30bp6k0.png)
 
 Now every time the WarBerryPi is alive the weaved main page will show it as Online.
 
