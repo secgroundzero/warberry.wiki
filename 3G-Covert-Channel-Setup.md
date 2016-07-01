@@ -21,7 +21,7 @@ Follow the default installation instructions
 
 Now every time the WarBerryPi is alive the weaved main page will show it as Online.
 
-![alt tag](http://tinypic.com?ref=28jxg6w)
+![alt tag](https://i.imgsafe.org/6893ad8cee.png)
 
 To see the connection options click the name of the WarBerryPi.
 
