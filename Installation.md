@@ -55,14 +55,11 @@ Download WarBerry by cloning the Git repository:
 - sudo apt-get install w3af-console
 - sudo apt-get install ettercap-text-only
 - sudo apt-get install cryptcat
-- sudo apt-get install ike-scan
-- sudo git clone https://github.com/stasinopoulos/commix.git 
+- sudo apt-get install ike-scan 
 - sudo git clone https://github.com/sqlmapproject/sqlmap.git 
 - sudo git clone https://github.com/CoreSecurity/impacket.git
 - sudo git clone https://github.com/samratashok/nishang.git
 - sudo git clone https://github.com/SpiderLabs/Responder.git
-- sudo git clone https://github.com/sophron/wifiphisher.git
-- sudo git clone https://github.com/Dionach/CMSmap.git
 - sudo git clone https://github.com/PowerShellMafia/PowerSploit.git
 - sudo git clone https://github.com/offensive-security/exploit-database.git
 - sudo wget https://download.sysinternals.com/files/SysinternalsSuite.zip
