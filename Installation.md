@@ -41,6 +41,7 @@ Download WarBerry by cloning the Git repository:
 - sudo apt-get install sg3-utils 
 - sudo apt-get install netdiscover 
 - sudo apt-get install macchanger 
+- sudo apt-get install unzip
 - sudo wget http://seclists.org/nmap-dev/2016/q2/att-201/clamav-exec.nse -O /usr/share/nmap/scripts/
  
 #### Optional and Mandatory Tools for Post Exploitation. Install in ../WarBerry/Tools/ directory
