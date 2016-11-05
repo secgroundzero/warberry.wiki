@@ -13,7 +13,9 @@ Thank you also to all those who take the time to test and post bugs.
 - malbolgias
 - Dbof
 - sigwo
+- Cabalist
 - FrUh
+- TheKingOfShade
 
 A big thank you also goes to all the people that developed the awesome tools that WarBerryPi uses.
 
