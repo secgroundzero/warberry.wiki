@@ -35,6 +35,7 @@ Download WarBerry by cloning the Git repository:
 - sudo apt-get install python-bluez
 - sudo pip install optparse-pretty
 - sudo pip install netaddr
+- sudo pip install urlib3
 - sudo pip install ipaddress 
 - sudo apt-get install ppp 
 - sudo apt-get install xprobe2
