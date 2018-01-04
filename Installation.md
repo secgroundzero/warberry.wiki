@@ -1,5 +1,9 @@
 #### Auto installation of dependencies
 
+## First clone the report
+
+```sudo git clone https://github.com/secgroundzero/warberry.git ```
+
 ```sudo bash setup.sh```
 
 #### Manual Installation of dependencies
