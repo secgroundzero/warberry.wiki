@@ -1,6 +1,6 @@
 #### Auto installation of dependencies
 
-```sudo bash bootstrap.sh```
+```sudo bash setup.sh```
 
 #### Manual Installation of dependencies
 
